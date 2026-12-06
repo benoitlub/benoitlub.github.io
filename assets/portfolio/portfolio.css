@@ -85,3 +85,7 @@ h3{font-size:clamp(1.9rem,3.8vw,3.85rem);letter-spacing:-.05em}
  .directory a{grid-template-columns:1fr auto;gap:.2rem .7rem}.directory a span{grid-row:2}.directory a b{grid-column:2;grid-row:1/3}
 }
 @media(max-width:350px){.masthead{flex-wrap:wrap;padding-top:.45rem}.masthead nav a{min-height:34px}}
+.island-poster{width:100%;min-width:0}
+.arrow{display:block;flex:none}
+.arrow.down-right{transform:rotate(90deg)}
+.directory .arrow{color:var(--mint)}
